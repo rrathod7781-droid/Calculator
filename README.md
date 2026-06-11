@@ -28,7 +28,9 @@ This project demonstrates multiple approaches to solving the same problem and he
 
 # 📸 Project Output
 
-![Calculator Output](C:\Users\admin\OneDrive\Documents\Python Project\Screenshot 2026-06-11 193627.png)
+<p align = "center">
+<img src = "C:\Users\admin\OneDrive\Documents\Python Project\Output.png" alt = "Calculator Output" width = "600">
+</p>
 
 ### Output Explanation
 
